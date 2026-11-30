@@ -1,5 +1,5 @@
-const USER="skatevibe";
-const REPO="rpg-assets";
+const USER="mari-starrynight";
+const REPO="lesyeuxdemari";
 const ROOT="assets";
  
 const gallery=document.getElementById("gallery");
